@@ -6,6 +6,7 @@ message = f'{greeting}, {name.upper()}. Welcome!', company
 
 print(message)
 
+print("hello.py file")
 
 # ---
 # -name: Install NMAP
